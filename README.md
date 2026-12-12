@@ -18,8 +18,6 @@ Artisan technique avec **~5 ans d'expérience** (start-up industrielle, agence e
 
 ## Projet phare — Recoway *(Bêta privée)*
 
-**[Fansoa/recoway](https://github.com/Fansoa/recoway)** · *Les Affluents du Numérique (Entrepreneuriat)*
-
 Conception et développement intégral en solo d'une plateforme métier collaborative multi-organisations pour la filière textile/linge/chaussures (ESS) :
 
 - **Accessibilité d'usage forte** : parcours épurés pensés pour des équipes terrain peu familières du numérique ou francophones non natifs.
