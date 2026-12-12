@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://francois-verin.fr" target="_blank" rel="noreferrer">
-    <img src="./assets/banner-github.svg" alt="François Verin — Développeur Web Fullstack Freelance pour TPE et PME" width="100%" />
-  </a>
-</p>
-
 # François Verin — Développeur Web Fullstack Freelance
 
 Artisan technique avec **~5 ans d'expérience** (start-up industrielle, agence et projets produits), j'accompagne les dirigeants de **TPE et PME** et les équipes produits dans la conception de **projets web sur-mesure au forfait** — fiables, lisibles et cohérents avec leur budget.
